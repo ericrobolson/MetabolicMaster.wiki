@@ -1,5 +1,5 @@
 Routes:
-# get '/:user_id/:year/:month/:day'
+### get '/:user_id/:year/:month/:day'
 Get the weight for a user on that day.
 
 # put '/:user_id/:year/:month/:day/:weight'

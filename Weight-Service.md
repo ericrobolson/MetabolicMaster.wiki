@@ -1,4 +1,3 @@
-Routes:
 ### get '/:user_id/:year/:month/:day'
 Get the weight for a user on that day.
 

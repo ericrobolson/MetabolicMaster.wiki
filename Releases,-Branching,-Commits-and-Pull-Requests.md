@@ -10,4 +10,6 @@
 ### Commits
 * Each commit should start with the ticket #. E.g. for issue #3, the commit would be '#3: Commit 1.'. 
 
+### Releases
+* When the **development** branch has reached a stable point, merge back into **master** 
 

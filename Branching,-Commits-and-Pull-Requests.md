@@ -9,6 +9,5 @@
 
 ### Commits
 * Each commit should start with the ticket #. E.g. for issue #3, the commit would be '#3: Commit 1.'. 
-### Pull Requests
 
 
